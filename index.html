@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aviator Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH CONTAINER -->
+<div class="auth-container">
+    <!-- REGISTER -->
+    <div class="register-form">
+        <h2>Register</h2>
+        <input type="text" id="reg-username" placeholder="Username">
+        <input type="text" id="reg-phone" placeholder="Phone Number">
+        <input type="password" id="reg-password" placeholder="Password">
+        <button id="register-btn">Register</button>
+        <p>Already have an account? <span id="show-login">Log In</span></p>
+    </div>
+
+    <!-- LOGIN -->
+    <div class="login-form" style="display:none;">
+        <h2>Log In</h2>
+        <input type="text" id="login-username" placeholder="Username">
+        <input type="password" id="login-password" placeholder="Password">
+        <button id="login-btn">Log In</button>
+        <p>Don't have an account? <span id="show-register">Register</span></p>
+    </div>
+</div>
+
+<!-- GAME CONTAINER -->
+<div class="game-container" style="display:none;">
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">Aviator</div>
+        <div class="wallet-controls">
+            <button class="deposit-button">Deposit</button>
+            <button class="withdraw-button">Withdraw</button>
+        </div>
+        <div class="balance">200.69 KES</div>
+    </div>
+
+    <!-- Promo Banner -->
+    <div class="promo">
+        <span class="finished">FINISHED</span>
+        Catch x10, Win KES 300
+    </div>
+
+    <!-- Crash History -->
+    <div class="history">
+        <span>10.10x</span>
+        <span>1.34x</span>
+        <span>4.60x</span>
+        <span>1.23x</span>
+        <span>45.03x</span>
+    </div>
+
+    <!-- Game Area -->
+    <div class="game-area">
+        <canvas id="graph"></canvas>
+        <div class="multiplier">1.00x</div>
+
+        <!-- Predictor & Warning -->
+        <div class="prediction-container">
+            <div class="prediction">Crash at: ?x</div>
+            <div class="safe-cashout">Safe cashout: ?x</div>
+            <div class="predict-warning"></div>
+        </div>
+
+        <!-- Countdown Bar -->
+        <div class="countdown-bar-container">
+            <div class="countdown-bar"></div>
+        </div>
+
+        <!-- Next round timer -->
+        <div class="next-round-timer">Next round in: <span id="timer">0</span>s</div>
+    </div>
+
+    <!-- Betting Panel -->
+    <div class="bet-panel">
+        <div class="bet-controls">
+            <button class="minus">-</button>
+            <span class="bet-amount">20.00</span>
+            <button class="plus">+</button>
+        </div>
+        <button class="bet-button">Bet 20.00 KES</button>
+        <button class="cashout-button" onclick="cashOut()">Cash Out</button>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <span class="active">All Bets</span>
+        <span>Previous</span>
+        <span>Top</span>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
